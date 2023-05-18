@@ -1,5 +1,5 @@
 [minio]
 endpoint = "localhost:9000"
-accessKeyID = "xxxxxx"
-secretAccessKey = "xxxxxx"
+accessKeyID = "ltPQ5DTrZvGjCleV"
+secretAccessKey = "6jGHdQ4ggildQKrLZQyFJYTR1pLxPaVo"
 ssl = false

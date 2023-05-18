@@ -38,14 +38,14 @@ func TestComponent_MakeBucketWithContext(t *testing.T) {
 	cmp := newCmp()
 	ctx := context.Background()
 	// location 为空时会采用默认的 region
-	err := cmp.MakeBucketWithContext(ctx, bucketName, "")
+	err := cmp.MakeBucket(ctx, bucketName, "")
 	assert.Equal(t, nil, err)
 }
 
 func TestComponent_ListBucketsWithContext(t *testing.T) {
 	cmp := newCmp()
 	ctx := context.Background()
-	buckets, err := cmp.ListBucketsWithContext(ctx)
+	buckets, err := cmp.ListBuckets(ctx)
 	assert.Equal(t, nil, err)
 	log.Printf("all buckets:%v \n", buckets)
 }
