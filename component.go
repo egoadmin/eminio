@@ -90,8 +90,8 @@ func (c *Component) ListBuckets(ctx context.Context) ([]minio.BucketInfo, error)
 	return c.client.ListBuckets(ctx)
 }
 
-// BucketExistsWithContext 检查存储桶是否存在
-func (c *Component) BucketExistsWithContext(ctx context.Context, bucketName string) (bool, error) {
+// BucketExists 检查存储桶是否存在
+func (c *Component) BucketExists(ctx context.Context, bucketName string) (bool, error) {
 	bucketName = strings.TrimSpace(bucketName)
 	if bucketName == "" {
 		return false, errBucketNameEmpty
