@@ -53,7 +53,7 @@ func TestComponent_ListBucketsWithContext(t *testing.T) {
 func TestComponent_BucketExistsWithContext(t *testing.T) {
 	cmp := newCmp()
 	ctx := context.Background()
-	exist, err := cmp.BucketExistsWithContext(ctx, bucketName)
+	exist, err := cmp.BucketExists(ctx, bucketName)
 	assert.Equal(t, nil, err)
 	log.Printf("%s exist:%v \n", bucketName, exist)
 }
@@ -63,7 +63,7 @@ func TestComponent_RemoveBucket(t *testing.T) {
 	ctx := context.Background()
 	err := cmp.RemoveBucket(ctx, bucketName)
 	assert.Equal(t, nil, err)
-	exist, err := cmp.BucketExistsWithContext(ctx, bucketName)
+	exist, err := cmp.BucketExists(ctx, bucketName)
 	assert.Equal(t, nil, err)
 	assert.Equal(t, false, exist)
 }
