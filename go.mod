@@ -1,4 +1,4 @@
-module git.vectec.io/ego-component/eminio
+module git.vicno.cc/ego-component/eminio
 
 go 1.19
 
