@@ -9,7 +9,7 @@ import (
 	"github.com/gotomicro/ego/core/elog"
 	"github.com/minio/minio-go/v7"
 
-	"git.vicno.cc/ego-component/eminio"
+	"github.com/egoadmin/eminio"
 )
 
 func main() {

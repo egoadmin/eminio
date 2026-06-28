@@ -1,4 +1,4 @@
-module git.vicno.cc/ego-component/eminio
+module github.com/egoadmin/eminio
 
 go 1.19
 
